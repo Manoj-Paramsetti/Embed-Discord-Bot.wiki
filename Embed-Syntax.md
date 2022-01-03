@@ -4,7 +4,10 @@
 !embed
 <h1>Your Heading<desc>Description<h1>
 ```
+Output:
+
 <img src="https://imgur.com/5yQTxgs.png">
+<br>
 <em>This message is sent by me. So, it shows my name and profile</em>
 <be>
 
@@ -13,6 +16,8 @@
 !embed
 <h2>Your Heading<desc>Description<h2>
 ```
+Output:
+
 <img src="https://imgur.com/1nPZJoM.png">
 
 **Inline:**
@@ -21,6 +26,8 @@
 <inline>Your Heading<desc>Description<inline>
 <inline>Your Heading<desc>Description<inline>
 ```
+Output:
+
 <img src="https://imgur.com/fHd9cMA.png">
 
 **Footer:**
@@ -28,6 +35,8 @@
 !embed
 <footer>This is footer<footer>
 ```
+Output:
+
 <img src="https://imgur.com/3sEJO4f.png">
 
 ### Images
@@ -40,6 +49,9 @@ In images, you can use PNG, JPG, JPEG, and GIF
 !embed
 <thumbnail>https://media.giphy.com/media/krkrHAEodHgzP72rTI/giphy.gif<thumbnail>
 ```
+
+Output:
+
 <img src="https://imgur.com/SGoWZ8R.png">
 
 
@@ -48,6 +60,9 @@ In images, you can use PNG, JPG, JPEG, and GIF
 !embed
 <img>https://media.giphy.com/media/krkrHAEodHgzP72rTI/giphy.gif<img>
 ```
+
+Output:
+
 <img src="https://imgur.com/BFHRXyI.png">
 
 
@@ -56,7 +71,12 @@ In images, you can use PNG, JPG, JPEG, and GIF
 !embed
 <footerImg>This is footer<img>https://i.pinimg.com/originals/88a5ef.png<footerImg>
 ```
+
+Output:
+
 <img src="https://imgur.com/ZKiDzHu.png">
+
+--- 
 
 ## Note
 All the syntax will work fine, if we use all in one embed but using both footer and footerImg will not work.
@@ -78,12 +98,6 @@ Use enter to make another syntax.
 
 ```
 <img src="https://imgur.com/FGu6WXD.png">
-
-## Image Sources:
-  <a href="https://dribbble.com"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Dribbble_logo.png" height="50px"></a>
-  <a href="https://www.pinterest.com"><img src="https://1000logos.net/wp-content/uploads/2018/03/Pinterest-logo.png" height="50px"></a>
-  <a href="https://giphy.com"><img src="https://stileex.xyz/wp-content/uploads/2019/03/4-gif-linea-giphy-450x225.png" height="50px"></a>
-  <a href="https://imgur.com"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Imgur_logo.svg/1200px-Imgur_logo.svg.png" height="50px"></a>
 
 [License](https://github.com/Manoj-Paramsetti/Embed-Discord-Bot/blob/main/LICENSE) &nbsp;&nbsp;&nbsp;&nbsp; 
 [Portfolio](http://manoj-paramsetti.github.io/)&nbsp;&nbsp;&nbsp;&nbsp; 
