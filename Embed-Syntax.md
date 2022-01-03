@@ -1,12 +1,3 @@
-# Embed-Discord-Bot
-A bot to send custom embed messages from users
-
-## How to use this bot?
-
-You can get simple help prompt using !help command on discord
-
-**You need to learn some format to send the embed message suing this bot**
-
 ### Text
 **Heading 1:**
 ```xml
