@@ -5,7 +5,7 @@
 <h1>Your Heading<desc>Description<h1>
 ```
 <img src="https://imgur.com/5yQTxgs.png">
-<em>This meassage is sent by me. So, it shows my name and profile</em>
+<em>This message is sent by me. So, it shows my name and profile</em>
 <be>
 
 **Heading 2:**
@@ -31,7 +31,7 @@
 <img src="https://imgur.com/3sEJO4f.png">
 
 ### Images
-In images you can use PNG, JPG, JPEG, and GIF
+In images, you can use PNG, JPG, JPEG, and GIF
 <br>
 <br>
 
@@ -51,7 +51,7 @@ In images you can use PNG, JPG, JPEG, and GIF
 <img src="https://imgur.com/BFHRXyI.png">
 
 
-**Footer with img:**
+**Footer with IMG:**
 ```xml
 !embed
 <footerImg>This is footer<img>https://i.pinimg.com/originals/88a5ef.png<footerImg>
@@ -79,7 +79,7 @@ Use enter to make another syntax.
 ```
 <img src="https://imgur.com/FGu6WXD.png">
 
-## Image Sorces:
+## Image Sources:
   <a href="https://dribbble.com"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Dribbble_logo.png" height="50px"></a>
   <a href="https://www.pinterest.com"><img src="https://1000logos.net/wp-content/uploads/2018/03/Pinterest-logo.png" height="50px"></a>
   <a href="https://giphy.com"><img src="https://stileex.xyz/wp-content/uploads/2019/03/4-gif-linea-giphy-450x225.png" height="50px"></a>
