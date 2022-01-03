@@ -54,7 +54,7 @@ In images you can use PNG, JPG, JPEG, and GIF
 **Footer with img:**
 ```xml
 !embed
-<footerImg>This is footer<img>https://i.pinimg.com/originals/1c/54/f7/1c54f7b06d7723c21afc5035bf88a5ef.png<footerImg>
+<footerImg>This is footer<img>https://i.pinimg.com/originals/88a5ef.png<footerImg>
 ```
 <img src="https://imgur.com/ZKiDzHu.png">
 
