@@ -72,9 +72,9 @@ Use enter to make another syntax.
 <inline>Inline Heading<desc>Some description<inline>
 <inline>Inline Heading<desc>Some description<inline>
 <inline>Inline Heading<desc>Some description<inline>
-<thumbnail>https://images-na.ssl-images-amazon.com/images/I/71-RNACX5hL._SL1500_.jpg<thumbnail>
+<thumbnail>https://ssl-images-amazon.com/images/I/710.jpg<thumbnail>
 <img>https://media.giphy.com/media/krkrHAEodHgzP72rTI/giphy.gif<img>
-<footerImg>Now! you're reading the footer <img>https://thumbs.dreamstime.com/b/design-can-be-used-as-logo-icon-complement-to-job-code-125006405.jpg<footerImg>
+<footerImg>Now! you're reading the footer <img>https://dreamstime.com/b/design-05.jpg<footerImg>
 
 ```
 <img src="https://imgur.com/FGu6WXD.png">
